@@ -1,0 +1,260 @@
+/* Geral */
+*{
+    margin: 0;
+    padding: 0;;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Source Sans Pro', sans-serif;
+}
+h1{
+    font-size: clamp(2.5rem, 2vw, 3rem);
+    font-weight: bold;
+    color: #fff;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+p{
+    font-size: clamp(1rem, 1.0vw, 2rem);
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: normal;
+}
+li{
+    font-size: clamp(1rem, 1.0vw, 2rem);
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: normal;
+}
+/* Classes */
+.Limite{
+    max-width: 1024px;
+    margin: 0 auto;
+}
+.Topo{
+    background-color: #00cad1;;
+    width: 100%;
+}
+.Topo-1{
+    display: flex;
+    padding: 0% 20px;
+    min-height: 60px;
+    gap: 40px;
+    align-items: center;
+    text-align: center;
+}
+.Logo{
+    width: clamp(100px, 2vw, 150px);
+    height: 60px;
+}
+.Links{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+.Links a{
+    color: #fff;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.Links a:hover{
+    color: #000000;
+    text-decoration: underline;
+    text-decoration-color: #222323;
+}
+/* Banner */
+.Banner{
+    background-image: url(assets/recepcao.png);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.Banner h2{
+    font-size: clamp(1rem, 1.5vw, 2rem);
+    font-weight: normal;
+
+    margin-top: 10px;
+}
+/* Sobre a Clínica */
+.Sobre{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+    text-align: center;
+}
+.Sobre h2{
+    font-size: clamp(24px, 2.0vw, 64px);
+    color: rgba(0, 0, 0, 0.7);
+    margin-bottom: 8px;
+}
+.Lista{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+    text-align: center;
+}
+.Lista h3{
+    font-size: clamp(20px, 1.5vw, 48px);
+    color: rgba(0, 0, 0, 0.7);
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+.Lista ul{
+    position: relative;
+}
+.Lista ul::before{
+    content: "";
+    display: block; /* ESSENCIAL */
+    width: 200px;
+    height: 200px;
+    background-image: url("assets/medico.jpg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    right: 340px;
+    top: -70px;
+    border-radius: 20%;
+}
+/* Imagens */
+.Especialidades{
+    background-color: #aaacae;
+    padding: 20px;
+}
+.Especialidades h2{
+    color: rgba(255, 255, 255, 0.7);
+}
+.Especialidades p{
+    color: rgba(255, 255, 255, 0.7);
+}
+.Imagens{
+    height: auto;
+    border-radius: 10px;
+    display: flex;
+    gap: 20px;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.Card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    border-radius: 20px;
+    margin-right: 7px;
+}
+.Card img{
+    width: clamp(200px, 20vw, 400px);
+    height: auto;
+    border-radius: 20px 20px 0 0;
+}
+.Card figcaption{
+    width: clamp(200px, 20vw, 400px);
+    font-size: clamp(1.2rem, 1.0vw, 1.8rem);
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 0px 0px 20px 20px;
+}
+.Link{
+    display: flex;
+    justify-content: center;
+}
+.Link a{
+    display: inline-block;
+    text-align: center;
+    padding: 10px 20px;
+    background-color: #00cad1;;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 20px;
+    width: clamp(100px, 10vw, 200px);
+    font-size: clamp(1.2rem, 1.0vw, 1.8rem);
+}
+.Link a:hover{
+    color: #fff;
+    text-decoration: underline;
+    text-decoration-color: #3b3c3c;
+    background-color: #00777b;
+}
+/* Contato */
+.Contato p{
+    line-height: 25px;
+}
+.Contato span{
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.7);
+}
+.Mapa{
+    margin-top: 20px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+/* Rodapé */
+footer{
+    background-color: #00cad1;;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    height: auto;
+}
+.Rodape img{
+    width: clamp(100px, 10vw, 150px);
+    height: auto;
+}
+.Rodape p{
+    font-size: clamp(1rem, 1.0vw, 1.5rem);
+    color: #fff;
+    line-height: 30px;
+}
+/* Estilos para telas */
+@media (orientation: portrait) {
+}
+@media (orientation: landscape) {
+}
+@media (max-width: 425px){
+    .Lista ul::before{
+        display: none;
+        p{
+    font-size: clamp(0.8rem, 1.0vw, 1.8rem);
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: normal;
+}
+li{
+    font-size: clamp(0.8rem, 1.0vw, 1.8rem);
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: normal;
+}
+    }
+}
+@media (max-width: 768px)  {
+    .Lista ul::before{
+        display: none;
+    }
+}
+@media (max-width: 1024px) {
+    .Lista ul::before{
+        display: none;
+    }
+}
+@media (min-width: 1650px) {
+    .Lista ul{
+        position: relative;
+    }
+    .Lista ul::before{
+    width: clamp(200px, 20vw, 330px);
+    height: clamp(200px, 20vw, 220px);
+    right: clamp(340px, 20vw, 400px);
+    position: absolute;
+    right: clamp(340px, 20vw, calc(340px + 25%));
+    }
+}

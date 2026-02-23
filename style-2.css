@@ -1,0 +1,166 @@
+/* Geral */
+*{
+    margin: 0;
+    padding: 0;;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Source Sans Pro', sans-serif;
+}
+h1{
+    font-size: clamp(2.5rem, 2vw, 3rem);
+    font-weight: bold;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+p{
+    font-size: clamp(1.3rem, 1.0vw, 2.3rem);
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: normal;
+}
+h2{
+    font-size: clamp(1.5rem, 1.8vw, 2.8rem);
+    font-weight: bold;
+    color: #00cad1;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+/* Classes */
+.Limite{
+    max-width: 1024px;
+    margin: 0 auto;
+}
+.Topo{
+    background-color: #00cad1;;
+    width: 100%;
+}
+.Topo-1{
+    display: flex;
+    padding: 0% 20px;
+    min-height: 60px;
+    gap: 40px;
+    align-items: center;
+    text-align: center;
+}
+.Logo{
+    width: clamp(100px, 2vw, 150px);
+    height: 60px;
+}
+.Links{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+.Links a{
+    color: #fff;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.Links a:hover{
+    color: #000000;
+    text-decoration: underline;
+    text-decoration-color: #222323;
+}
+/* Conteúdo */
+.Escrita{
+    padding: 20px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.link{
+    text-align: center;
+}
+.Link a{
+    color: #000000;
+    text-decoration: underline;
+    margin: 10px 20px;
+    text-decoration-color: #04d6d9;
+}
+.Link a:hover{
+    color: #00cad1;
+    text-decoration: underline;
+    text-decoration-color: #016868;
+}
+.Tabela{
+    width: 100%;
+    border-collapse: collapse;
+}
+.Tabela th, .Tabela td{
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+.Tabela th{
+    background-color: #00cad1;
+    color: #fff;
+}
+.Tabela tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+.Tabela tr:nth-child(odd){
+    background-color: #a29d9d;
+}
+.Tabela td{
+    color: #000000;
+    font-size: clamp(1.3rem, 1.0vw, 2.3rem);
+    padding: 20px;
+}
+.Tabela th{
+    color: #fff;
+    font-size: clamp(1.3rem, 1.0vw, 2.3rem);
+    padding: 20px;
+}
+.imagem
+{
+    display: flex;
+    align-items: stretch;   /* ESSENCIAL */
+    margin-top: 20px;
+    margin-top: 20px;
+    flex-direction: row;
+}
+.imagem img{
+    width: 300px;        /* controla largura */
+    object-fit: cover;
+    display: block;
+}
+/* Rodapé */
+footer{
+    background-color: #00cad1;;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    height: auto;
+}
+.Rodape img{
+    width: clamp(100px, 10vw, 150px);
+    height: auto;
+}
+.Rodape p{
+    font-size: clamp(1rem, 1.0vw, 1.5rem);
+    color: #fff;
+    line-height: 30px;
+}
+/* Estilos para telas */
+@media (orientation: portrait) {
+}
+@media (orientation: landscape) {
+}
+@media (max-width: 425px){
+    .imagem img{
+        display: none;
+    }
+    
+}
+@media (max-width: 768px) {
+    .imagem img{
+        display: none;
+    }
+}
+@media (max-width: 1024px) {
+    .imagem img{
+        display: none;
+    }
+}
