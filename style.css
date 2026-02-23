@@ -224,7 +224,8 @@ footer{
 @media (max-width: 425px){
     .Lista ul::before{
         display: none;
-        p{
+    }
+     p{
     font-size: clamp(0.8rem, 1.0vw, 1.8rem);
     color: rgba(0, 0, 0, 0.7);
     font-weight: normal;
@@ -234,7 +235,6 @@ li{
     color: rgba(0, 0, 0, 0.7);
     font-weight: normal;
 }
-    }
 }
 @media (max-width: 768px)  {
     .Lista ul::before{
@@ -257,4 +257,5 @@ li{
     position: absolute;
     right: clamp(340px, 20vw, calc(340px + 25%));
     }
+
 }
